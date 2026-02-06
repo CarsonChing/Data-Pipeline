@@ -1,0 +1,29 @@
+Quality Report
+==============
+
+Total records processed: 9
+Valid: 9
+Invalid (removed): 0
+
+Completeness (% with non-empty value):
+  title: 9/9 (100.0%)
+  content: 9/9 (100.0%)
+  url: 9/9 (100.0%)
+  published: 9/9 (100.0%)
+
+Common validation failures (count):
+  0: missing required field: title
+  0: missing required field: content
+  0: missing required field: url
+  0: required field empty: title
+  0: required field empty: content
+  0: required field empty: url
+  0: invalid URL format
+  0: published must be ISO datetime or None
+  0: content too short
+
+Invalid records (removed):
+  (none)
+
+Deduplication: dropped 0 duplicate(s) (url + title).
+Output: 9 records written to cleaned_output.json.

@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Cursor / tooling
+.cursor/
+
+# Logs / temp
+*.log
+*.tmp
+*.swp
+*.swo
